@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Ahmedabad,_India-30363d?style=flat-square" alt="Ahmedabad, India">
 </p>
 
-I write firmware for microcontrollers, mostly ESP32-S3 with ESP-IDF and FreeRTOS.
+I write firmware for microcontrollers in C and C++, on FreeRTOS.
 I work across the whole device: peripheral drivers, connectivity, OTA updates, and keeping it stable on a few hundred KB of RAM.
 
 ### What I do
@@ -25,4 +25,4 @@ I work across the whole device: peripheral drivers, connectivity, OTA updates, a
   <img src="https://skillicons.dev/icons?i=c,cpp,cmake,python,bash,git,linux,vscode&theme=dark" alt="C, C++, CMake, Python, Bash, Git, Linux, VS Code">
 </p>
 
-`ESP-IDF` `FreeRTOS` `LVGL` `MQTT` `BLE` `lwIP` `Modbus RTU` `I²C` `SPI` `UART`
+`FreeRTOS` `LVGL` `MQTT` `BLE` `lwIP` `Modbus RTU` `I²C` `SPI` `UART`
